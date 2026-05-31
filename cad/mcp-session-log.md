@@ -9,6 +9,7 @@ V5 provenance stub for the hydraulophone L1 packet.
 | Date | Command | Result | Notes |
 | --- | --- | --- | --- |
 | 2026-05-30 | `qmd search "hydraulophone water jet acoustic organ pressurized water finger holes" -c instrument-builds` | unavailable | Search failed locally because sqlite-vec was unavailable: unable to open database file. No QMD output was used as fabrication, CAD, dimension, pressure, flow, tuning, or safety authority. |
+| 2026-05-30 | Wolfram source authored by hand | completed | Added `hydraulophone-starter.wl` and `wolfram/hydraulophone-wolfram-model.wl`. No MCP, Wolfram Desktop, Wolfram Cloud, hydraulic simulation, CAD, or CAM session was run; source is reference_only and not fabrication authority. |
 
 ## External Tool Sessions
 
