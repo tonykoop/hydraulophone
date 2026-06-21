@@ -94,7 +94,7 @@ hydraulophoneModelSummary =
    strouhalNumberEstimate, airTemperatureEstimate, cavityVolumeEstimate,
    neckDiameterEstimate, neckLengthEstimate, openJetCountEstimate];
 
-Manipulate[
+hydraulophoneExplorer = Manipulate[
  Module[{snapshot = hydraulophoneSnapshot[pressureDropPa, jetDiameterM, edgeDistanceM,
      strouhalNumber, airTemperatureC, cavityVolumeM3, neckDiameterM, neckLengthM,
      openJetCount]},
