@@ -1,0 +1,26 @@
+{
+  "product": "hydraulophone",
+  "pipeline": "studiopipeline:evolution-pipeline",
+  "stage": "0-intake",
+  "master_revision": "pre-commit intake, 2026-07-01",
+  "generated": "2026-07-01",
+  "cad_masters": [
+    {
+      "path": "design.md",
+      "format": "design-note",
+      "sha256": "5fe8a922a9c60cd05f1f691b78dc0b17e7d3aa78ad8f6512329e415c327e7607",
+      "authority": "concept_only",
+      "lossy": false,
+      "notes": "No OpenSCAD/CAD master and no design-table workbook exist yet (L1 concept packet; scad is optional at this level). design.md is the current governing document for subsystem boundaries and measurement gates."
+    },
+    {
+      "path": "wolfram/hydraulophone-wolfram-model.wl",
+      "format": "wolfram-source",
+      "sha256": "57b711e4a42412b1a02c451f1fab290f589c5d44e3ebe009a6ededc2f1608795",
+      "authority": "reference_only",
+      "lossy": false,
+      "notes": "Parametric relationship model with estimate placeholders only; source-only, not executed, not fabrication authority."
+    }
+  ],
+  "notes": "This is a design-study L1 packet with no measured or selected reference architecture yet (design.md Design Thesis). No CAD, DXF, jet geometry, pressure, or flow value exists. Gate A (Alpha workspace compile) not applicable until a water-loop safety plan and single-jet coupon exist per design.md Measurement Gates."
+}

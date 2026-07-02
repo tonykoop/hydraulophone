@@ -16,6 +16,7 @@ V5 provenance stub for the hydraulophone L1 packet.
 | session_id | tool | input_authority | outputs | role | authority_result | review_status | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | none-2026-05-30 | none | User prompt concept: water-jet acoustic organ with pressurized water through finger-holes driving sound. | `README.md`, `design.md`, `bom.csv`, `decision-record.md`, `visual-output-register.csv`, `cad/mcp-session-log.md` | l1_concept_packet | concept_only | self_checked | No MCP, CAD, image, audio, Wolfram, hydraulic simulation, acoustic model, or CAM tool generated artifacts. |
+| fable-v5-refresh-2026-07-01 | claude-code (Fable 5) | design.md, bom.csv, decision-record.md | sourcing.csv, cut-list.csv, validation.csv, risks.md, drawing-brief.md | packet_refresh | concept_only | self_checked | V5 baseline-file gap fix: scaffolded the 5 missing required baseline files (sourcing/cut-list/validation/risks/drawing-brief), all TBD-marked and keyed to design.md subsystems/Measurement Gates. No new dimension, pressure, flow, or fabrication claim made. No .scad authored — L1 packet, scad remains optional. Wolfram model (wolfram/hydraulophone-wolfram-model.wl) and cad/ placeholder kept as-is. |
 
 ## Authority Notes
 

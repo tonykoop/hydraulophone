@@ -35,6 +35,11 @@ are `pending_measurement`.
 - `visual-output-register.csv` - V5 authority register; every row is
   `concept_only` or `pending_measurement`.
 - `cad/mcp-session-log.md` - QMD and provenance stub; no MCP/CAD session run.
+- `sourcing.csv`, `cut-list.csv`, `validation.csv`, `risks.md`,
+  `drawing-brief.md` - V5 baseline scaffolds; every row/section is TBD or
+  `pending_measurement` pending a selected reference architecture.
+- `evolution/` - evolution-pipeline Stage 0 intake: master manifest,
+  design-intent, and revision register (Gate A not applicable yet).
 
 ## Readiness
 

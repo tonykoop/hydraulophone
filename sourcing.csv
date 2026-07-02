@@ -1,0 +1,11 @@
+item,required_spec,search_terms,supplier_candidates,date_checked,unit_price_usd,lead_time,substitution_risk,notes
+Water supply/reservoir,TBD,"hydraulophone water reservoir supply",TBD,TBD,TBD,TBD,TBD,"No supply type, capacity, or water-quality spec selected yet (design.md HYD-SUPPLY); estimate class only in bom.csv"
+Pump/pressure source,TBD,"low pressure water pump musical fountain",TBD,TBD,TBD,TBD,TBD,"Pump type/pressure/flow pending_measurement (bom.csv HYD-PUMP); safety relief must precede any live testing"
+Pressure relief/shutoff,TBD,"water pressure relief valve shutoff",TBD,TBD,TBD,TBD,TBD,"Required safety category; hardware not selected (bom.csv HYD-RELIEF)"
+Filter/debris control,TBD,"inline water filter debris",TBD,TBD,TBD,TBD,TBD,"Cleanliness/clog control pending design input (bom.csv HYD-FILTER)"
+Jet/aperture hardware,TBD,"water jet nozzle musical instrument",TBD,TBD,TBD,TBD,TBD,"Jet geometry/spacing not specified (bom.csv HYD-JETS)"
+Resonator/acoustic coupling stock,TBD,"acoustic resonator tube cavity material",TBD,TBD,TBD,TBD,TBD,"Cavity/tube/edge/baffle strategy not specified (bom.csv HYD-RESONATOR)"
+Drainage hardware,TBD,"drain trough return plumbing",TBD,TBD,TBD,TBD,TBD,"Drain route/capacity pending review (bom.csv HYD-DRAIN)"
+Splash guards/containment,TBD,"splash guard wet zone containment",TBD,TBD,TBD,TBD,TBD,"Player/floor protection geometry not released (bom.csv HYD-SPLASH)"
+Frame/service-access structure,TBD,"wet equipment service frame",TBD,TBD,TBD,TBD,TBD,"Frame material/layout not specified (bom.csv HYD-FRAME)"
+Sanitation supplies,TBD,"public fountain sanitation cleaning",TBD,TBD,TBD,TBD,TBD,"Cleaning protocol requires review before public use (bom.csv HYD-SANITATION)"

@@ -1,0 +1,6 @@
+part,qty,rough_dimensions_in,final_dimensions_in,material,grain_or_orientation,operation,notes
+Frame/service-access structure,TBD,TBD,TBD,TBD,not_applicable,TBD,"No frame geometry defined; design.md keeps frame_service_status pending_measurement"
+Resonator/acoustic body,TBD,TBD,TBD,TBD,TBD,TBD,"No resonator strategy selected (design.md acoustic_coupling_status); cavity/tube/edge/baffle undecided"
+Jet/aperture plate,TBD,TBD,TBD,TBD,not_applicable,TBD,"Jet geometry, spacing, and count are pending_measurement (bom.csv HYD-JETS)"
+Drain trough/return path,TBD,TBD,TBD,TBD,not_applicable,TBD,"Drain routing and capacity pending review (bom.csv HYD-DRAIN)"
+Splash guard panels,TBD,TBD,TBD,TBD,not_applicable,TBD,"Splash-guard geometry and material not released (bom.csv HYD-SPLASH)"

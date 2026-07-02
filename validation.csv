@@ -1,0 +1,7 @@
+check_id,area,target,method,tolerance,measured,result,action
+VAL-001,Water-loop safety,"Safe supply/relief/shutoff plan reviewed before any live water test",design review against design.md Measurement Gates,pass/fail,TBD,TBD,"Block all wet testing until plan exists"
+VAL-002,Single-jet coupon,"One jet's flow behavior recorded without claiming a final note",coupon test with relief and drainage in place,not_applicable_first_pass,TBD,TBD,"Revise jet/nozzle selection"
+VAL-003,Player-interface,"Wet grip, comfort, splash exposure, and control assessed",hands-on trial with splash containment,pass/fail,TBD,TBD,"Redesign jet/finger-hole interface"
+VAL-004,Acoustic coupon,"Separate water-noise, resonator behavior, and any pitched response",recording + spectral review,not_applicable_first_pass,TBD,TBD,"Revise resonator/acoustic coupling strategy"
+VAL-005,Maintenance/sanitation,"Cleaning, drying, and leak inspection procedure verified",maintenance walkthrough,pass/fail,TBD,TBD,"Revise service-access design"
+VAL-006,Safety review,"Water pressure, slip risk, and electrical isolation reviewed for public interaction",safety checklist review,pass/fail,TBD,TBD,"Block public interaction until resolved"
